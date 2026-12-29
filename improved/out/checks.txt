@@ -1,0 +1,266 @@
+Checks of code/run_all.py on made-up exports. Pairs are (ours, true value from the generator's records).
+Made-up data: these numbers say nothing about the students surveyed.
+
+passed	default seed 1 runs	0	0
+passed	default seed 1 rows_in_file	491.0	491
+passed	default seed 1 after_consent	467.0	467
+passed	default seed 1 after_duplicates	453.0	453
+passed	default seed 1 career_pct_very_or_quite	50.993377	50.99337748344371
+passed	default seed 1 career_pct_very	16.335541	16.335540838852097
+passed	default seed 1 career_n_very	74.0	74.0
+passed	default seed 1 career_n_quite	157.0	157.0
+passed	default seed 1 career_base_n	453.0	453.0
+passed	default seed 1 career_welch_t	-5.88223	-5.882229893943809
+passed	default seed 1 career_welch_df	383.454614	383.4546139628625
+passed	default seed 1 career_welch_mdiff	-0.802833	-0.8028331250153173
+passed	default seed 1 career_welch_n_users	203.0	203.0
+passed	default seed 1 career_welch_n_never	201.0	201.0
+passed	default seed 1 career_welch_d	-0.584644	-0.5846444076474313
+passed	default seed 1 career_rounded	51.0	51.0
+passed	default seed 1 degree_pct_very_or_quite	47.240618	47.24061810154525
+passed	default seed 1 degree_pct_very	11.699779	11.699779249448124
+passed	default seed 1 degree_n_very	53.0	53.0
+passed	default seed 1 degree_n_quite	161.0	161.0
+passed	default seed 1 degree_base_n	453.0	453.0
+passed	default seed 1 degree_welch_t	-6.854222	-6.854221761372363
+passed	default seed 1 degree_welch_df	384.621676	384.62167621921816
+passed	default seed 1 degree_welch_mdiff	-0.917792	-0.917791779177918
+passed	default seed 1 degree_welch_n_users	202.0	202.0
+passed	default seed 1 degree_welch_n_never	198.0	198.0
+passed	default seed 1 degree_welch_d	-0.684041	-0.6840413821293244
+passed	default seed 1 degree_rounded	47.2	47.2
+passed	default seed 2 runs	0	0
+passed	default seed 2 rows_in_file	492.0	492
+passed	default seed 2 after_consent	463.0	463
+passed	default seed 2 after_duplicates	453.0	453
+passed	default seed 2 career_pct_very_or_quite	56.512141	56.5121412803532
+passed	default seed 2 career_pct_very	35.98234	35.98233995584989
+passed	default seed 2 career_n_very	163.0	163.0
+passed	default seed 2 career_n_quite	93.0	93.0
+passed	default seed 2 career_base_n	453.0	453.0
+passed	default seed 2 career_welch_t	6.146346	6.146345993293158
+passed	default seed 2 career_welch_df	297.633207	297.63320706180906
+passed	default seed 2 career_welch_mdiff	0.748562	0.7485619686298715
+passed	default seed 2 career_welch_n_users	227.0	227.0
+passed	default seed 2 career_welch_n_never	157.0	157.0
+passed	default seed 2 career_welch_d	0.657935	0.6579354836165098
+passed	default seed 2 career_rounded	56.5	56.5
+passed	default seed 2 degree_pct_very_or_quite	54.083885	54.083885209713024
+passed	default seed 2 degree_pct_very	36.203091	36.203090507726266
+passed	default seed 2 degree_n_very	164.0	164.0
+passed	default seed 2 degree_n_quite	81.0	81.0
+passed	default seed 2 degree_base_n	453.0	453.0
+passed	default seed 2 degree_welch_t	5.12059	5.120590232945142
+passed	default seed 2 degree_welch_df	284.101258	284.10125766754936
+passed	default seed 2 degree_welch_mdiff	0.68206	0.6820599886813805
+passed	default seed 2 degree_welch_n_users	228.0	228.0
+passed	default seed 2 degree_welch_n_never	155.0	155.0
+passed	default seed 2 degree_welch_d	0.554487	0.5544867623577808
+passed	default seed 2 degree_rounded	54.1	54.1
+passed	default seed 3 runs	0	0
+passed	default seed 3 rows_in_file	494.0	494
+passed	default seed 3 after_consent	469.0	469
+passed	default seed 3 after_duplicates	453.0	453
+passed	default seed 3 career_pct_very_or_quite	46.799117	46.799116997792495
+passed	default seed 3 career_pct_very	11.258278	11.258278145695364
+passed	default seed 3 career_n_very	51.0	51.0
+passed	default seed 3 career_n_quite	161.0	161.0
+passed	default seed 3 career_base_n	453.0	453.0
+passed	default seed 3 career_welch_t	4.821668	4.8216681145384666
+passed	default seed 3 career_welch_df	321.690765	321.69076454629146
+passed	default seed 3 career_welch_mdiff	0.588583	0.5885830194146626
+passed	default seed 3 career_welch_n_users	145.0	145.0
+passed	default seed 3 career_welch_n_never	238.0	238.0
+passed	default seed 3 career_welch_d	0.498932	0.4989323816745001
+passed	default seed 3 career_rounded	46.8	46.8
+passed	default seed 3 degree_pct_very_or_quite	47.682119	47.682119205298015
+passed	default seed 3 degree_pct_very	12.582781	12.582781456953642
+passed	default seed 3 degree_n_very	57.0	57.0
+passed	default seed 3 degree_n_quite	159.0	159.0
+passed	default seed 3 degree_base_n	453.0	453.0
+passed	default seed 3 degree_welch_t	4.325832	4.325831568299264
+passed	default seed 3 degree_welch_df	295.926679	295.92667868083674
+passed	default seed 3 degree_welch_mdiff	0.532994	0.5329937069223853
+passed	default seed 3 degree_welch_n_users	142.0	142.0
+passed	default seed 3 degree_welch_n_never	235.0	235.0
+passed	default seed 3 degree_welch_d	0.460532	0.46053164899192495
+passed	default seed 3 degree_rounded	47.7	47.7
+passed	answered base runs	0	0
+passed	answered base rows_in_file	477.0	477
+passed	answered base after_consent	461.0	461
+passed	answered base after_duplicates	453.0	453
+passed	answered base career_pct_very_or_quite	66.891892	66.89189189189189
+passed	answered base career_pct_very	31.981982	31.98198198198198
+passed	answered base career_n_very	142.0	142.0
+passed	answered base career_n_quite	155.0	155.0
+passed	answered base career_base_n	444.0	444.0
+passed	answered base career_welch_t	1.243261	1.243261264960994
+passed	answered base career_welch_df	65.117558	65.1175579376764
+passed	answered base career_welch_mdiff	0.26445	0.26444963875903094
+passed	answered base career_welch_n_users	362.0	362.0
+passed	answered base career_welch_n_never	52.0	52.0
+passed	answered base career_welch_d	0.19068	0.19067956345600254
+passed	answered base career_rounded	66.9	66.9
+passed	answered base degree_pct_very_or_quite	68.636364	68.63636363636364
+passed	answered base degree_pct_very	30.0	30.0
+passed	answered base degree_n_very	132.0	132.0
+passed	answered base degree_n_quite	170.0	170.0
+passed	answered base degree_base_n	440.0	440.0
+passed	answered base degree_welch_t	0.560787	0.5607874285138494
+passed	answered base degree_welch_df	61.260661	61.26066103382495
+passed	answered base degree_welch_mdiff	0.125184	0.12518433557266917
+passed	answered base degree_welch_n_users	359.0	359.0
+passed	answered base degree_welch_n_never	51.0	51.0
+passed	answered base degree_welch_d	0.093087	0.09308687200719568
+passed	answered base degree_rounded	68.6	68.6
+passed	keep last runs	0	0
+passed	keep last rows_in_file	498.0	498
+passed	keep last after_consent	474.0	474
+passed	keep last after_duplicates	453.0	453
+passed	keep last career_pct_very_or_quite	37.748344	37.74834437086093
+passed	keep last career_pct_very	12.803532	12.803532008830022
+passed	keep last career_n_very	58.0	58.0
+passed	keep last career_n_quite	113.0	113.0
+passed	keep last career_base_n	453.0	453.0
+passed	keep last career_welch_t	-0.736881	-0.7368808709359104
+passed	keep last career_welch_df	224.640134	224.6401340145387
+passed	keep last career_welch_mdiff	-0.099293	-0.09929325262257116
+passed	keep last career_welch_n_users	139.0	139.0
+passed	keep last career_welch_n_never	227.0	227.0
+passed	keep last career_welch_d	-0.085797	-0.08579703323290831
+passed	keep last career_rounded	37.7	37.7
+passed	keep last degree_pct_very_or_quite	37.748344	37.74834437086093
+passed	keep last degree_pct_very	14.348786	14.34878587196468
+passed	keep last degree_n_very	65.0	65.0
+passed	keep last degree_n_quite	106.0	106.0
+passed	keep last degree_base_n	453.0	453.0
+passed	keep last degree_welch_t	-2.208798	-2.2087983386091703
+passed	keep last degree_welch_df	230.851422	230.85142218501713
+passed	keep last degree_welch_mdiff	-0.29421	-0.2942101950912521
+passed	keep last degree_welch_n_users	140.0	140.0
+passed	keep last degree_welch_n_never	227.0	227.0
+passed	keep last degree_welch_d	-0.254985	-0.2549845431455576
+passed	keep last degree_rounded	37.7	37.7
+passed	keep first, double duplicates rows_in_file	498.0	498
+passed	keep first, double duplicates after_consent	474.0	474
+passed	keep first, double duplicates after_duplicates	453.0	453
+passed	keep first, double duplicates career_pct_very_or_quite	37.086093	37.086092715231786
+passed	keep first, double duplicates career_pct_very	12.582781	12.582781456953642
+passed	keep first, double duplicates career_n_very	57.0	57.0
+passed	keep first, double duplicates career_n_quite	111.0	111.0
+passed	keep first, double duplicates career_base_n	453.0	453.0
+passed	keep first, double duplicates career_welch_t	-1.414693	-1.4146928169529698
+passed	keep first, double duplicates career_welch_df	223.049604	223.04960384359742
+passed	keep first, double duplicates career_welch_mdiff	-0.191599	-0.19159918701809842
+passed	keep first, double duplicates career_welch_n_users	139.0	139.0
+passed	keep first, double duplicates career_welch_n_never	223.0	223.0
+passed	keep first, double duplicates career_welch_d	-0.165423	-0.16542259532455558
+passed	keep first, double duplicates career_rounded	37.1	37.1
+passed	keep first, double duplicates degree_pct_very_or_quite	38.189845	38.18984547461368
+passed	keep first, double duplicates degree_pct_very	14.348786	14.34878587196468
+passed	keep first, double duplicates degree_n_very	65.0	65.0
+passed	keep first, double duplicates degree_n_quite	108.0	108.0
+passed	keep first, double duplicates degree_base_n	453.0	453.0
+passed	keep first, double duplicates degree_welch_t	-2.253246	-2.253246190563689
+passed	keep first, double duplicates degree_welch_df	226.043654	226.04365399572865
+passed	keep first, double duplicates degree_welch_mdiff	-0.300893	-0.30089285714285685
+passed	keep first, double duplicates degree_welch_n_users	140.0	140.0
+passed	keep first, double duplicates degree_welch_n_never	224.0	224.0
+passed	keep first, double duplicates degree_welch_d	-0.262157	-0.2621567472729463
+passed	keep first, double duplicates degree_rounded	38.2	38.2
+passed	q5_only runs	0	0
+passed	q5_only rows_in_file	495.0	495
+passed	q5_only after_consent	474.0	474
+passed	q5_only after_duplicates	456.0	456
+passed	q5_only career_pct_very_or_quite	13.815789	13.81578947368421
+passed	q5_only career_pct_very	6.798246	6.798245614035087
+passed	q5_only career_n_very	31.0	31.0
+passed	q5_only career_n_quite	32.0	32.0
+passed	q5_only career_base_n	456.0	456.0
+passed	q5_only career_welch_t	-4.214453	-4.2144532791044265
+passed	q5_only career_welch_df	147.701229	147.70122866165306
+passed	q5_only career_welch_mdiff	-0.610372	-0.6103719224724986
+passed	q5_only career_welch_n_users	332.0	332.0
+passed	q5_only career_welch_n_never	115.0	115.0
+passed	q5_only career_welch_d	-0.560488	-0.5604879549917224
+passed	q5_only career_rounded	13.8	13.8
+passed	q5_only degree_pct_very_or_quite	14.254386	14.25438596491228
+passed	q5_only degree_pct_very	7.45614	7.456140350877193
+passed	q5_only degree_n_very	34.0	34.0
+passed	q5_only degree_n_quite	31.0	31.0
+passed	q5_only degree_base_n	456.0	456.0
+passed	q5_only degree_welch_t	-5.3872	-5.387200231654117
+passed	q5_only degree_welch_df	155.266387	155.26638691496572
+passed	q5_only degree_welch_mdiff	-0.713757	-0.7137571032113121
+passed	q5_only degree_welch_n_users	329.0	329.0
+passed	q5_only degree_welch_n_never	115.0	115.0
+passed	q5_only degree_welch_d	-0.688015	-0.6880149764009665
+passed	q5_only degree_rounded	14.3	14.3
+passed	weights run	0	0
+passed	weights career share	40.753351	40.7533511100629
+passed	weights career very	18.777093	18.77709279495029
+passed	weights degree share	39.425468	39.4254677878081
+passed	weights degree very	17.615722	17.61572119061186
+passed	unread university, average_sd runs	0	0
+passed	unread university, average_sd rows_in_file	491.0	491
+passed	unread university, average_sd after_consent	467.0	467
+passed	unread university, average_sd after_duplicates	453.0	453
+passed	unread university, average_sd career_pct_very_or_quite	28.03532	28.03532008830022
+passed	unread university, average_sd career_pct_very	16.556291	16.556291390728475
+passed	unread university, average_sd career_n_very	75.0	75.0
+passed	unread university, average_sd career_n_quite	52.0	52.0
+passed	unread university, average_sd career_base_n	453.0	453.0
+passed	unread university, average_sd career_welch_t	-5.972877	-5.972876598080663
+passed	unread university, average_sd career_welch_df	317.020298	317.0202978671083
+passed	unread university, average_sd career_welch_mdiff	-0.88304	-0.8830398517145506
+passed	unread university, average_sd career_welch_n_users	260.0	260.0
+passed	unread university, average_sd career_welch_n_never	166.0	166.0
+passed	unread university, average_sd career_welch_d	-0.602129	-0.6021293308041898
+passed	unread university, average_sd career_rounded	28.0	28.0
+passed	unread university, average_sd degree_pct_very_or_quite	30.242826	30.242825607064017
+passed	unread university, average_sd degree_pct_very	20.0883	20.08830022075055
+passed	unread university, average_sd degree_n_very	91.0	91.0
+passed	unread university, average_sd degree_n_quite	46.0	46.0
+passed	unread university, average_sd degree_base_n	453.0	453.0
+passed	unread university, average_sd degree_welch_t	-6.524354	-6.524353739219401
+passed	unread university, average_sd degree_welch_df	319.546195	319.54619489217436
+passed	unread university, average_sd degree_welch_mdiff	-0.954849	-0.9548493876199933
+passed	unread university, average_sd degree_welch_n_users	265.0	265.0
+passed	unread university, average_sd degree_welch_n_never	171.0	171.0
+passed	unread university, average_sd degree_welch_d	-0.651266	-0.6512658627169371
+passed	unread university, average_sd degree_rounded	30.2	30.2
+passed	renamed column without setting stops	1	1
+passed	column named in settings runs	0	0
+passed	column named in settings rows_in_file	499.0	499
+passed	column named in settings after_consent	475.0	475
+passed	column named in settings after_duplicates	453.0	453
+passed	column named in settings career_pct_very_or_quite	59.381898	59.381898454746135
+passed	column named in settings career_pct_very	17.880795	17.880794701986755
+passed	column named in settings career_n_very	81.0	81.0
+passed	column named in settings career_n_quite	188.0	188.0
+passed	column named in settings career_base_n	453.0	453.0
+passed	column named in settings career_welch_t	2.066484	2.0664840872184236
+passed	column named in settings career_welch_df	182.753786	182.75378577046996
+passed	column named in settings career_welch_mdiff	0.288314	0.2883141762452106
+passed	column named in settings career_welch_n_users	261.0	261.0
+passed	column named in settings career_welch_n_never	116.0	116.0
+passed	column named in settings career_welch_d	0.251308	0.2513075877764101
+passed	column named in settings career_rounded	59.4	59.4
+passed	column named in settings degree_pct_very_or_quite	60.04415	60.04415011037528
+passed	column named in settings degree_pct_very	20.750552	20.750551876379692
+passed	column named in settings degree_n_very	94.0	94.0
+passed	column named in settings degree_n_quite	178.0	178.0
+passed	column named in settings degree_base_n	453.0	453.0
+passed	column named in settings degree_welch_t	3.020139	3.020138829215305
+passed	column named in settings degree_welch_df	167.728521	167.72852128842825
+passed	column named in settings degree_welch_mdiff	0.447799	0.4477988278587981
+passed	column named in settings degree_welch_n_users	253.0	253.0
+passed	column named in settings degree_welch_n_never	116.0	116.0
+passed	column named in settings degree_welch_d	0.385991	0.38599128090237117
+passed	column named in settings degree_rounded	60.0	60.0
+passed	missing export stops	1	1
+passed	missing questionnaire stops	1	1
+passed	missing career column stops	1	1
+passed	unknown label stops	1	1
+
+261 checks, 261 passed, 0 failed

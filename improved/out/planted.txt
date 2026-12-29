@@ -1,0 +1,13 @@
+Planted errors, each in a copy of code/run_all.py, run through test/test_all.py on made-up exports.
+caught (38 checks failed)	P1 top two widened to the top three (neutral counted)
+caught (146 checks failed)	P2 scale reversed
+caught (52 checks failed)	P3 blanks left out of the base under the default
+caught (206 checks failed)	P4 consent screening skipped
+caught (225 checks failed)	P5 deduplication skipped
+caught (194 checks failed)	P6 degree item read in place of the career item
+caught (220 checks failed)	P7 one university only
+caught (38 checks failed)	P8 overall share as the mean of the university shares
+caught (90 checks failed)	P9 'Not sure' users put in the never-used group
+caught (18 checks failed)	P10 pooled-variance df in place of the Welch df
+caught (161 checks failed)	P11 last submission kept in place of the first
+11 planted, 11 caught

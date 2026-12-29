@@ -1,0 +1,3 @@
+passed	exact: main number match (expected match)
+passed	66.8: main number miss (expected miss)
+passed	degree item read: main number miss (expected miss)

@@ -1,0 +1,22 @@
+key	printed	decimals	place
+n_kept	453	0	Section 2.1; Tables 1 and 2
+career_n_very	140	0	Section 3.1.3
+career_n_quite	163	0	Section 3.1.3
+career_pct_very	30.9	1	Section 3.1.3
+career_pct_quite	36.0	1	Section 3.1.3
+career_pct_very_or_quite	66.9	1	Section 3.1.3 (main number)
+degree_n_very	127	0	Section 3.1.3
+degree_n_quite	172	0	Section 3.1.3
+degree_pct_very	28.0	1	Section 3.1.3
+degree_pct_quite	38.0	1	Section 3.1.3
+degree_pct_very_or_quite	66.0	1	Section 3.1.3
+career_welch_mdiff	0.54	2	Section 3.1.3, last paragraph
+career_welch_t	5.12	2	Section 3.1.3, last paragraph
+career_welch_df	313.63	2	Section 3.1.3, last paragraph
+career_welch_d	0.52	2	Section 3.1.3, last paragraph
+degree_welch_mdiff	0.68	2	Section 3.1.3, last paragraph
+degree_welch_t	6.72	2	Section 3.1.3, last paragraph
+degree_welch_df	322.95	2	Section 3.1.3, last paragraph
+degree_welch_d	0.67	2	Section 3.1.3, last paragraph
+table1_brunel	142	0	Table 1
+table1_bangor	311	0	Table 1

@@ -1,0 +1,12 @@
+switch	value	default meaning	place in the paper
+C1_columns_by_name	{}	columns found by the wording read from the questionnaire, unless named here	Section 2.1 (Microsoft Forms); Appendix A
+C2_consent	"all_five"	rows kept when all five screening questions are answered with the first label (Yes)	Section 2.1: 45 removed 'for withholding consent or providing duplicate responses'
+C3_dup_key_question	6	duplicates found by the e-mail answer (question 6), lowercased; blank never a duplicate	Section 2.1; the rule for duplicates is not stated
+C3_keep	"first"	the first submission by completion time is kept	Section 2.1; not stated
+C4_top_codes	[5, 4]	labels coded 5 (first printed) to 1 (last printed); very or quite important = codes 5 and 4	Section 2.3 (coding 1 to 5, 5 the most); Appendix A question 30
+C5_base	"all_kept"	all kept students; a blank counts as not important	Section 3.1.3: 140/453 = 30.9 and 163/453 = 36.0 (arithmetic on printed numbers)
+C6_universities	"pooled"	both universities pooled in one share; no share by university is written (the paper prints none in its text)	Section 3.1.3 speaks of 'students'; Tables 1 and 2
+C7_weights	"none"	no weights	Not named anywhere in the paper
+C9_use_question	14	Welch test, question 14 'Yes' against 'No'; 'Not sure' and blanks left out	Section 3.1.3, last paragraph: 'had used' against 'had never used'; fractional df
+C9_d	"pooled_sd"	Cohen's d with the pooled standard deviation	Section 3.1.3; not stated (SPSS 27 and later use the pooled SD)
+C10_decimals	1	shares rounded half up to one decimal, as printed	Section 3.1.3

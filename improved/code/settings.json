@@ -1,0 +1,34 @@
+{
+  "export_file": "survey_export.csv",
+  "questionnaire_file": "Data_Sheet_1.docx",
+  "meta_columns": {"id": "ID", "start": "Start time", "completion": "Completion time"},
+  "time_format": "%m/%d/%y %H:%M:%S",
+
+  "C1_columns_by_name": {},
+
+  "C2_consent": "all_five",
+  "C2_consent_questions": [1, 2, 3, 4, 5],
+  "C2_agree_question": 5,
+  "C2_yes_label_index": 0,
+
+  "C3_dup_key_question": 6,
+  "C3_keep": "first",
+
+  "main_item": [30, 2],
+  "side_item": [30, 1],
+  "C4_top_codes": [5, 4],
+
+  "C5_base": "all_kept",
+
+  "C6_universities": "pooled",
+
+  "C7_weights": "none",
+  "C7_weight_column": "",
+
+  "C9_use_question": 14,
+  "C9_users_label_index": 0,
+  "C9_never_label_index": 1,
+  "C9_d": "pooled_sd",
+
+  "C10_decimals": 1
+}

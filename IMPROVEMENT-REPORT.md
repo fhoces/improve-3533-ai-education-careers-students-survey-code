@@ -5,8 +5,8 @@
 | Study | The impact of AI on education and careers: What do students think? |
 | Authors | Sarah R. Thomson, Beverley Ann Pickard-Jones, Stephanie Baines and Pauldy C. J. Otermans, 2024 |
 | Version used | Journal article, Frontiers in Artificial Intelligence 7:1457299, published 14 November 2024, https://doi.org/10.3389/frai.2024.1457299, with its supplement Data_Sheet_1.docx (Appendices A and B) |
-| Census score before | 3 of 7: method described in detail: a survey of 453 students at two British universities with its questions printed, and simple shares of the answers; no code or data published |
-| Census score after | 4 of 7: code of ours, written from the paper and its questionnaire, runs from a survey export to the main share, its two parts, the same share for the degree, and the test of users against never-users; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail: a survey of 453 students at two British universities with its questions printed, and simple shares of the answers; no code or data published |
+| Census score after | 3 of 6: code of ours, written from the paper and its questionnaire, runs from a survey export to the main share, its two parts, the same share for the degree, and the test of users against never-users; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.91 dollars at API list prices: 2.75 for the searches, the code and its checks and 2.16 for the second check and this repository |
